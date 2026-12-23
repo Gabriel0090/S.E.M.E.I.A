@@ -17,7 +17,7 @@ O repositório continha somente os metadados de `.git`, sem commits e sem arquiv
 | Frontend | Gabriel | `frontend/` |
 | Recursos visuais do frontend | Gabriel | `assets/` |
 | Banco de dados, Supabase e estruturas relacionadas | Livia | `database/`, `backend/app/models/` e `backend/app/db/` |
-| API, serviços e integração Google Drive | Área compartilhada; tarefas distribuídas entre Gabriel e Livia | `backend/`, exceto as áreas de dados acima |
+| API, serviços, integração Google Drive e relatórios Excel | Gabriel | `backend/`, exceto as áreas de dados acima |
 | Arquitetura, regras e contratos de integração | Gabriel e Livia | `docs/` e documentos da raiz |
 
 ## Organização
@@ -34,8 +34,8 @@ O repositório continha somente os metadados de `.git`, sem commits e sem arquiv
 - Backend próprio: Python, FastAPI e API REST. O Supabase não substitui essa camada.
 - Dados: PostgreSQL, SQLAlchemy e Alembic.
 - Integração: Google Drive API, com área reservada no backend.
-- Única decisão tecnológica em avaliação: uso de Supabase Auth.
+- Autenticação: Supabase Auth, sob responsabilidade de Livia; integração com frontend e backend sob responsabilidade de Gabriel.
 
-Nenhuma dependência foi instalada e nenhum ambiente, recurso remoto, tabela, migração ou funcionalidade foi implementado. Os detalhes de requisitos, contratos e modelo de dados serão documentados nas próximas etapas.
+Nenhuma dependência foi instalada e nenhum ambiente, recurso remoto, tabela, migração ou funcionalidade foi implementado. O solicitante definiu o MVP, as etapas seguintes, a adoção de Supabase Auth e a nova divisão de trabalho. O escopo aprovado está em `docs/system-rules.md`; contratos, modelo de dados e regras detalhadas ainda precisam ser combinados. Esta atualização é documental e de planejamento.
 
 Consulte `ANDAMENTO.md` para as próximas etapas e `AGENTS.md` para as regras obrigatórias.

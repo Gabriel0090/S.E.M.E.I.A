@@ -5,7 +5,7 @@
 - `tables/`: documentação futura das tabelas aprovadas.
 - `relationships/`: documentação futura dos relacionamentos aprovados.
 - `migrations/`: reserva para o ambiente Alembic; `versions/` receberá revisões futuras.
-- `supabase/`: documentação sobre o Supabase; somente a adoção de Supabase Auth está em avaliação.
+- `supabase/`: documentação do Supabase Auth aprovado para o MVP; configuração sob responsabilidade de Livia, com integração frontend/backend de Gabriel.
 
 Modelos SQLAlchemy ficarão em `../backend/app/models/` e configuração de acesso e sessões em `../backend/app/db/`, também sob responsabilidade de Livia. Não há um segundo fluxo de migrações via Supabase: a tecnologia aprovada para migrações é Alembic.
 

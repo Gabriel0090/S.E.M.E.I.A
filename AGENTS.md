@@ -7,16 +7,16 @@ Estas regras se aplicam a todo o repositório, a desenvolvedores e a assistentes
 - Leia `CONTEXTO.md` e `ANDAMENTO.md` antes de alterar o projeto.
 - Execute somente o escopo solicitado. Na etapa inicial, crie apenas estrutura e documentação.
 - Não implemente funcionalidades, páginas, componentes visuais, autenticação ou tabelas nesta etapa.
-- Respeite a arquitetura aprovada: React, TypeScript, Vite e Tailwind CSS no frontend; Python e FastAPI em API REST no backend próprio; PostgreSQL, SQLAlchemy e Alembic nos dados; Google Drive API para integração. Supabase Auth continua em avaliação.
+- Respeite a arquitetura aprovada: React, TypeScript, Vite e Tailwind CSS no frontend; Python e FastAPI em API REST no backend próprio; PostgreSQL, SQLAlchemy e Alembic nos dados; Google Drive API para integração; Supabase Auth para autenticação.
 - Não substitua tecnologias aprovadas nem adicione decisões técnicas sem definição explícita dos responsáveis. Apresente a dúvida e registre a decisão aprovada.
 - Não instale dependências nem gere configurações de ferramentas sem necessidade e autorização de escopo.
 - Não invente requisitos, regras de negócio, entidades ou funcionalidades. Registre dúvidas como pendências.
 
 ## Organização e colaboração
 
-- Gabriel é responsável por `frontend/` e pela preparação dos recursos em `assets/`.
-- Livia é responsável por `database/`, `backend/app/models/` e `backend/app/db/`, incluindo documentação de dados e materiais do Supabase.
-- As demais áreas do backend são compartilhadas: combinem a divisão de tarefas antes de editar os mesmos arquivos. Isso não altera as responsabilidades principais de Gabriel e Livia.
+- Gabriel é responsável por `frontend/`, pela preparação dos recursos em `assets/` e pelo backend fora das áreas de dados de Livia, incluindo integração Google Drive e geração de relatórios Excel.
+- Livia é responsável por `database/`, `backend/app/models/` e `backend/app/db/`, incluindo documentação de dados e configuração do Supabase Auth.
+- Gabriel e Livia devem combinar as interfaces entre backend, dados e autenticação antes de implementar ou editar os mesmos arquivos. A divisão aprovada está em `CONTEXTO.md` e `docs/integration.md`.
 - Mudanças nas interfaces entre frontend e dados devem ser combinadas entre Gabriel e Livia e registradas em `docs/integration.md`.
 - Preserve arquivos existentes e trabalho de outras pessoas. Não apague, sobrescreva ou reorganize conteúdo sem necessidade demonstrada.
 - Use nomes descritivos e consistentes; mantenha diretórios em inglês, em minúsculas, e arquivos Markdown descritivos em `kebab-case`, exceto os documentos obrigatórios da raiz.
