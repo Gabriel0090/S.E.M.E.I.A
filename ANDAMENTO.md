@@ -13,6 +13,8 @@
 
 ## Definições antes da implementação
 
+- [x] Documentar no `README.md` o fluxo aprovado `feature/backend`, `feature/front` e `feature/dados` → `dev` → `main`, com responsabilidades e padrão de commits.
+
 - [x] Confirmar frontend React, TypeScript, Vite e Tailwind CSS.
 - [x] Confirmar backend próprio Python/FastAPI com API REST.
 - [x] Confirmar PostgreSQL, SQLAlchemy, Alembic e integração Google Drive API.
